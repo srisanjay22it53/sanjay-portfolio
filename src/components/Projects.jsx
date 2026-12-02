@@ -90,22 +90,6 @@ function Projects() {
 
     {
       number: "06",
-      title: "Coliseum Badminton",
-      description:
-        "A badminton website designed with a modern responsive interface for showcasing the badminton facility and its information.",
-      technologies: [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
-      github:
-        "https://github.com/srisanjay22it53/coliseum-badminton",
-      liveDemo:
-        "https://coliseum-badminton.vercel.app/"
-    },
-
-    {
-      number: "07",
       title: "AgileFlow – Agile Project Management System",
       description:
         "An Agile project management system for managing projects, tasks, team members, priorities, deadlines and task progress.",
