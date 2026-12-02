@@ -126,7 +126,7 @@ function Projects() {
         "Bootstrap"
       ],
       github: "https://github.com/srisanjay22it53/UniDesk.git",
-      liveDemo: ""
+      liveDemo: "https://unidesk-lime.vercel.app/"
     }
   ];
 
