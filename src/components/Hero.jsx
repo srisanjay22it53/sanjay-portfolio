@@ -17,7 +17,7 @@ function Hero() {
         </h1>
 
         <h2>
-          Java · Python · Spring Boot · Flask
+          Java · Python · MySQL · Flask
         </h2>
 
         <p className="hero-description">
