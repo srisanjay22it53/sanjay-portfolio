@@ -6,7 +6,6 @@ function Skills() {
     { name: "Flask", category: "Framework" },
     { name: "HTML", category: "Web" },
     { name: "CSS", category: "Web" },
-    { name: "MongoDB", category: "Database" },
     { name: "MySQL", category: "Database" },
     { name: "GitHub", category: "Tools" }
   ];
