@@ -121,7 +121,6 @@ function Projects() {
         "Python",
         "Flask",
         "MySQL",
-        "Jinja2",
         "HTML",
         "CSS",
         "Bootstrap"
