@@ -110,6 +110,24 @@ function Projects() {
         "https://github.com/srisanjay22it53/agileflow-project-management",
       liveDemo:
         "https://agileflow-project-management-xi.vercel.app/"
+    },
+
+    {
+      number: "07",
+      title: "UniDesk",
+      description:
+        "UniDesk is a student management system for managing student records, courses, attendance, and academic marks through a responsive dashboard.",
+      technologies: [
+        "Python",
+        "Flask",
+        "MySQL",
+        "Jinja2",
+        "HTML",
+        "CSS",
+        "Bootstrap"
+      ],
+      github: "",
+      liveDemo: ""
     }
   ];
 
@@ -133,14 +151,16 @@ function Projects() {
 
               <div className="project-links">
 
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="github-link"
-                >
-                  GitHub ↗
-                </a>
+                {project.github && (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="github-link"
+                  >
+                    GitHub ↗
+                  </a>
+                )}
 
                 {project.liveDemo && (
                   <a
